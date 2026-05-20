@@ -1,0 +1,3 @@
+:HL["/_next/static/chunks/15tei2fr348fz.css","style"]
+:HL["/_next/static/chunks/15d.fz.8aj.g-.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"1wRJNwsTmLam0ySHMwnra"}

@@ -1,0 +1,8 @@
+node_modules
+node_modules
+node_modules/
+.next/
+dist/
+service-account.json
+.env
+.env.local
